@@ -2,6 +2,11 @@
 
 This project is a proof-of-concept middleware designed to reduce the token cost of long conversations with large language models (LLMs) by converting extensive message histories into a single image.
 
+## Blog Post
+
+For a detailed walkthrough and explanation of this project, check out the Medium article:
+[Cutting LLM Costs by Converting Long Text into Images](https://medium.com/@pcb.it18/cutting-llm-costs-by-converting-long-text-into-images-28eebc61656d)
+
 ## The Problem
 
 When interacting with LLMs like GPT-4, the entire conversation history is typically sent with each new request. As the conversation grows, so does the number of tokens, leading to significantly higher API costs. A conversation with thousands of words can quickly become expensive to maintain.
