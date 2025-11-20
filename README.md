@@ -1,4 +1,4 @@
-# Token Cost Reducer
+# SnapToken
 
 This project is a proof-of-concept middleware designed to reduce the token cost of long conversations with large language models (LLMs) by converting extensive message histories into a single image.
 
@@ -55,10 +55,10 @@ When using the client or sending direct requests, ensure you provide your API ke
 
 ### 3. Run the Proxy Server
 
-Start the middleware by running the main script:
+Start the middleware by running the server script:
 
 ```bash
-python main.py
+python server.py
 ```
 
 You will see a message indicating that the server is running on port 8000.
